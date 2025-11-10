@@ -65,6 +65,7 @@ Due to time constraints, the following improvements could be considered for futu
 
 - CI/CD Pipeline: Automate the build, test, and deployment process using a CI/CD pipeline.
 - Caching: Important for handling rate limits imposed by third-party services.
-- Extended Error Handling: Add support for more detailed error responses and codes.
+- Extended Error Handling and Testing: Add support for more detailed error responses and codes. Increase test coverage
+  to include edge cases and failure scenarios.
 - Tracing & Metrics: Enhanced observability through distributed tracing and metrics to monitor service health and
   performance effectively.
