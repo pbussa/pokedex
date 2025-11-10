@@ -59,6 +59,13 @@ GET api/v1/pokemon/translated/{name}: Fetches a Pokemon with a translated descri
 GET /livez: Returns a 200 response if the service is alive.
 ```
 
+Example Request:
+
+```sh
+curl http://localhost:8001/api/v1/pokemon/pikachu
+curl http://localhost:8001/api/v1/pokemon/translated/pikachu
+```
+
 ## Future Improvements
 
 Due to time constraints, the following improvements could be considered for future iterations:
